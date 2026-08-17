@@ -1,0 +1,12 @@
+.bi{
+    color: #dc3545;
+    text-decoration: currentColor;
+}
+p{
+    color: #dc3546bd;
+}
+.card:hover{
+    transition: 1.3ms;
+    transform: scale(1.03);
+}
+
